@@ -1,0 +1,120 @@
+/* Navbar Styles */
+.navbar {
+    background-color: #111; /* off-black */
+    padding: 15px 0;
+    text-align: center;
+    border-top: 2px solid white;
+    border-bottom: 2px solid white;
+}
+
+.navbar-nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: inline-flex;
+    gap: 30px;
+}
+
+.nav-item .nav-link {
+    color: #FFD700; /* yellow text */
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.nav-item .nav-link:hover {
+    background-color: #222;
+    border: 2px solid #FFD700;
+}
+
+    /* Button-style links inside table */
+nav-link a {
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: #007BFF; /* blue button */
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+nav-link a:hover {
+    background-color: #0056b3;
+}
+
+/* category.css */
+
+/* Apply a dark book-themed background */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: url('../images/dark-book.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+}
+
+/* Container box for the hero section */
+.hero-section {
+    background-color: rgba(0, 0, 0, 0.8); /* semi-transparent black */
+    max-width: 600px;
+    margin: 60px auto;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(255, 223, 0, 0.4);
+    text-align: center;
+}
+
+/* Heading styles */
+.wlcm {
+    margin: 0;
+    color: #ffcc00; /* bright yellow */
+    font-weight: bold;
+}
+
+.wlcm:nth-child(1) {
+    font-size: 1.8rem;
+}
+
+.wlcm:nth-child(2) {
+    font-size: 2.8rem;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 4px #000;
+}
+
+/* Category list styles */
+.hero-section1 {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Individual category item styled like a button */
+.hero-item {
+    background-color: #ffcc00;
+    border-radius: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hero-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 204, 0, 0.6);
+}
+
+/* Link styles */
+.hero-link {
+    display: block;
+    padding: 12px 20px;
+    color: #000;
+    font-size: 1.2rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.hero-link:hover {
+    color: #333;
+}

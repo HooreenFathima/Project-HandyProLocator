@@ -1,0 +1,81 @@
+/* Reset and base styles */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: url("../images/about1.jpeg")no-repeat center center fixed;
+    background-size: cover;
+    background-color: #000; /* pure black background */
+    color: #f0f0f0;
+}
+
+/* Navbar Styles */
+.navbar {
+    background-color: #111; /* off-black */
+    padding: 15px 0;
+    text-align: center;
+    border-top: 2px solid white;
+    border-bottom: 2px solid white;
+}
+
+.navbar-nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: inline-flex;
+    gap: 30px;
+}
+
+.nav-item .nav-link {
+    color: #FFD700; /* yellow text */
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.nav-item .nav-link:hover {
+    background-color: #222;
+    border: 2px solid #FFD700;
+}
+
+/* Table Styles */
+table {
+    margin: 50px auto;
+    border-collapse: collapse;
+    width: 80%;
+    background-color: #1e1e1e; /* dark gray like ChatGPT */
+    color: #f5f5f5; /* off-white */
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+table, th, td {
+    border: 1px solid white;
+}
+
+td, th {
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #FFD700; /* yellow for column headers */
+    color: #000;
+    font-weight: bold;
+}
+
+/* Button-style links inside table */
+td a {
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: #007BFF; /* blue button */
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+td a:hover {
+    background-color: #0056b3;
+}

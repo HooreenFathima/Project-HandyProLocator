@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+    <link rel="stylesheet" href="css/signin.css">
+</head>
+<body>
+    <div class="sign-up">
+        <h2>
+          Register
+        </h2>
+      </div>
+      <form action="Notification.jsp" method="post">
+          <div class="navbar">
+              <ul class="navbar-nav  ">
+                <li class="nav-item active">
+                  <a class="nav-link" href="index.html">Home <span class="sr-only">(current)</span></a>
+                </li>
+              </ul>
+           </div>
+         
+        <div class="register">User Email
+          <input type="email" name="email" placeholder="Email" required />
+        </div>
+        <div class="register">User Name
+          <input type="text" name="name" placeholder="Name" />
+        </div>
+          
+          <div class="register">Category
+              <select name="category">
+                  <option>Doctor</option>
+                  <option>Electrician</option>
+                  <option>Plumber</option>
+              </select>
+        </div>
+          <p align="center"><b>Feedback</b></p> 
+         <div class="register">
+             <textarea rows="15" name="feedback" cols="50" placeholder="Enter your feedback , experience ,complaints here" required/></textarea>
+        </div>
+        <div class="register">Service person Name
+          <input type="text" name="pname" placeholder="Service Person Name" />
+        </div>
+        
+        
+        <div class="register"> 
+          <input type="submit" value="Submit" placeholder="submit" />
+        </div>
+      </form>
+</body>
+</html>

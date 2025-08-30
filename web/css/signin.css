@@ -1,0 +1,110 @@
+/* signin.css */
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: url('../images/.jpg') no-repeat center center fixed;
+    background-size: 1100px 500px;
+    margin-left: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    min-height: 100vh;
+    background-color: #f9f9f9;
+}
+
+/* Left Section: Login Form */
+form {
+    width: 40%;
+    padding: 60px 40px;
+    background-color: #fff;
+    margin-left: 10px;
+    box-shadow: 4px 4px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    align-self: center;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+}
+
+
+.nav-item {
+    position: relative;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #FFD700;
+    font-weight: 500;
+    padding: 8px 12px;
+    transition: all 0.3s ease-in-out;
+}
+
+.nav-link:hover {
+    border: 2px solid white;
+    border-radius: 4px;
+}
+
+.sign-in h2 {
+    justify-content: center;
+    align-items: center;
+    font-size: 2.5rem;
+    color: #222;
+    margin-bottom: 30px;
+}
+
+
+.register {
+    margin-bottom: 25px;
+    color: #444;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.register input {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.register input[type="submit"] {
+    background-color: #ffcc00;
+    border: none;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.register input[type="submit"]:hover {
+    background-color: #e6b800;
+}
+
+/* Right Section: Quotation Image */
+body::after {
+    content: "";
+    background: url('../images/signin.jpeg') no-repeat center center;
+    background-size: cover;
+    flex: 1;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+select{
+    width: 30rem;
+}
+
+option {
+    width: 30px;
+    height: 3px;
+}

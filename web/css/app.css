@@ -1,0 +1,114 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: url('../images/T.jpg') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Hero Section (center wrapper) */
+.hero-section {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    width: 90%;
+}
+
+/* Welcome text */
+.wlcm {
+    text-align: center;
+    margin-bottom: 10px;
+    color: black;
+}
+
+/* Navbar styles */
+.navbar {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.navbar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.navbar li {
+    display: inline;
+    margin: 0 10px;
+}
+
+.navbar a {
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link {
+    color: #FFD700; /* Yellow like in screenshot */
+}
+
+.navbar .hero-link {
+    color: #6a00ff; /* Purple-Blue for logout */
+}
+
+/* Form */
+form {
+    margin-top: 10px;
+}
+
+.register {
+    margin-bottom: 20px;
+    text-align: left;
+    color: #333;
+}
+
+.register b {
+    display: block;
+    margin-bottom: 8px;
+}
+
+/* Inputs */
+input[type="date"],
+input[type="submit"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin-top: 6px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* Button */
+input[type="submit"] {
+    background-color: #FFD700;
+    color: black;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #e6c200;
+}
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : Jun 5, 2025, 8:41:02 AM
+    Author     : DELL
+*/
+
